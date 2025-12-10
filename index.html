@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умный Тренажёр</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>УмныйТренажёр</span>
+            </div>
+            <nav class="nav">
+                <a href="#about">О системе</a>
+                <a href="#features">Возможности</a>
+                <a href="#demo">Демо</a>
+                <a href="#signup" class="btn login-btn">Войти</a>
+                <a href="#signup" class="btn signup-btn">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+  
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Обучение, которое подстраивается под вас</h1>
+                <p>Интеллектуальная система создаёт персонализированные задания для каждого ученика</p>
+                <div class="hero-buttons">
+                    <a href="#signup" class="btn primary-btn">Начать бесплатно</a>
+                    <a href="#demo" class="btn secondary-btn">Смотреть демо</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="demo-card">
+                    <div class="card-header">
+                        <h4>Пример задания</h4>
+                        <span class="badge">Уровень 3</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="task">Решите уравнение:</p>
+                        <p class="equation">2x + 5 = 15</p>
+                        <div class="options">
+                            <div class="option">x = 5</div>
+                            <div class="option correct">x = 10</div>
+                            <div class="option">x = 7</div>
+                            <div class="option">x = 3</div>
+                        </div>
+                        <div class="actions">
+                            <button class="btn small primary-btn">Проверить</button>
+                            <button class="btn small secondary-btn">Подсказка</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Как это работает</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="icon"><i class="fas fa-user-cog"></i></div>
+                    <h3>Адаптация</h3>
+                    <p>Сложность заданий меняется под ваш уровень</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Подсказки</h3>
+                    <p>Умные наводящие вопросы вместо ответов</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Аналитика</h3>
+                    <p>Детальная статистика вашего прогресса</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Геймификация</h3>
+                    <p>Баллы, уровни и достижения</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <h2 class="section-title">Попробуйте тренажёр</h2>
+            <div class="demo-wrapper">
+                <div class="task-demo">
+                    <div class="task-header">
+                        <span class="subject">Математика</span>
+                        <span class="difficulty">Средний уровень</span>
+                    </div>
+                    <div class="task-content">
+                        <p>Найдите площадь прямоугольника со сторонами 8 см и 5 см.</p>
+                        <div class="answer-options">
+                            <div class="option">
+                                <input type="radio" id="opt1" name="answer" checked>
+                                <label for="opt1">40 см²</label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" id="opt2" name="answer">
+                                <label for="opt2">32 см²</label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" id="opt3" name="answer">
+                                <label for="opt3">26 см²</label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" id="opt4" name="answer">
+                                <label for="opt4">13 см²</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="task-footer">
+                        <button class="btn primary-btn">Проверить ответ</button>
+                        <button class="btn secondary-btn">Получить подсказку</button>
+                    </div>
+                </div>
+                <div class="progress-demo">
+                    <h3><i class="fas fa-chart-pie"></i> Ваш прогресс</h3>
+                    <div class="progress-circle">
+                        <div class="circle">
+                            <span>75%</span>
+                        </div>
+                    </div>
+                    <div class="stats">
+                        <div class="stat">
+                            <span>Решено заданий:</span>
+                            <strong>24</strong>
+                        </div>
+                        <div class="stat">
+                            <span>Точность:</span>
+                            <strong>86%</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="signup" id="signup">
+        <div class="container">
+            <div class="signup-content">
+                <h2 class="section-title">Начните обучение сегодня</h2>
+                <p>Первую неделю — бесплатно</p>
+                <form class="signup-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <input type="password" placeholder="Пароль" required>
+                    <button type="submit" class="btn primary-btn large">Создать аккаунт</button>
+                </form>
+                <div class="benefits">
+                    <div class="benefit"><i class="fas fa-check"></i> Персональная программа</div>
+                    <div class="benefit"><i class="fas fa-check"></i> Без рекламы</div>
+                    <div class="benefit"><i class="fas fa-check"></i> Поддержка 24/7</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-brain"></i>
+                    <h3>Умный Тренажёр</h3>
+                    <p>Обучение будущего уже здесь</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">О системе</a>
+                    <a href="#features">Возможности</a>
+                    <a href="#demo">Демо</a>
+                    <a href="#signup">Регистрация</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Умный Тренажёр. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
